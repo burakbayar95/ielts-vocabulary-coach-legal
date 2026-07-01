@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://burakbayar95.github.io/ielts-vocabulary-coach-legal/sitemap.xml
